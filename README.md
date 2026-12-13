@@ -1,6 +1,6 @@
 # Everything You Make With AI Is Average: the test
 
-Code and data for the Machines Awake episode **[Everything You Make With AI Is Average](https://www.youtube.com/@machinesawake)**
+Code and data for the Machines Awake episode **[Everything You Make With AI Is Average](https://youtu.be/YatPcE9sJaw)**
 (episode page: https://machinesawake.com/episodes/everything-you-make-with-ai-is-average/).
 
 Everyone in tech says: be more ambitious with AI. So we tested it. Every prompt, every answer and every judgement is here,
