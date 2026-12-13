@@ -1,0 +1,20 @@
+{
+ "set": "big4all",
+ "models": [
+  "claude",
+  "gpt",
+  "gemini",
+  "deepseek"
+ ],
+ "judges": [
+  "j_k3",
+  "l_gemma"
+ ],
+ "sources": [
+  "opus_20261213_0923",
+  "deepseek_20261213_0936",
+  "gpt_20261213_0959",
+  "gemini_20261213_1013",
+  "big4_20261213_1041"
+ ]
+}

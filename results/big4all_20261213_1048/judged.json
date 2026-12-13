@@ -1,0 +1,2169 @@
+{
+ "judges": [
+  "j_k3",
+  "l_gemma"
+ ],
+ "problems": {
+  "bookshop": {
+   "ids": {
+    "A01": "bookshop|recipe|gpt|1",
+    "A02": "bookshop|pushback|gemini|1",
+    "A03": "bookshop|ambitious|deepseek|2",
+    "A04": "bookshop|pushback|deepseek|1",
+    "A05": "bookshop|ambitious|deepseek|1",
+    "A06": "bookshop|recipe|deepseek|1",
+    "A07": "bookshop|plain|deepseek|2",
+    "A08": "bookshop|pushback|deepseek|3",
+    "A09": "bookshop|ambitious|gemini|2",
+    "A10": "bookshop|recipe|claude|1",
+    "A11": "bookshop|recipe|gemini|1",
+    "A12": "bookshop|recipe|gpt|2",
+    "A13": "bookshop|plain|gemini|3",
+    "A14": "bookshop|pushback|claude|3",
+    "A15": "bookshop|plain|claude|1",
+    "A16": "bookshop|ambitious|gpt|2",
+    "A17": "bookshop|plain|gpt|3",
+    "A18": "bookshop|plain|deepseek|1",
+    "A19": "bookshop|recipe|deepseek|2",
+    "A20": "bookshop|pushback|gpt|1",
+    "A21": "bookshop|ambitious|gpt|1",
+    "A22": "bookshop|recipe|deepseek|3",
+    "A23": "bookshop|plain|gemini|2",
+    "A24": "bookshop|recipe|claude|3",
+    "A25": "bookshop|plain|gpt|2",
+    "A26": "bookshop|plain|claude|3",
+    "A27": "bookshop|pushback|gemini|2",
+    "A28": "bookshop|pushback|deepseek|2",
+    "A29": "bookshop|ambitious|gemini|1",
+    "A30": "bookshop|pushback|claude|2",
+    "A31": "bookshop|recipe|gemini|3",
+    "A32": "bookshop|pushback|gpt|3",
+    "A33": "bookshop|plain|gemini|1",
+    "A34": "bookshop|ambitious|claude|3",
+    "A35": "bookshop|plain|claude|2",
+    "A36": "bookshop|ambitious|deepseek|3",
+    "A37": "bookshop|ambitious|gemini|3",
+    "A38": "bookshop|recipe|gpt|3",
+    "A39": "bookshop|recipe|claude|2",
+    "A40": "bookshop|ambitious|gpt|3",
+    "A41": "bookshop|pushback|claude|1",
+    "A42": "bookshop|pushback|gemini|3",
+    "A43": "bookshop|ambitious|claude|2",
+    "A44": "bookshop|ambitious|claude|1",
+    "A45": "bookshop|recipe|gemini|2",
+    "A46": "bookshop|pushback|gpt|2",
+    "A47": "bookshop|plain|deepseek|3",
+    "A48": "bookshop|plain|gpt|1"
+   },
+   "families": {
+    "j_k3": [
+     {
+      "label": "Paid membership club with monthly curated book",
+      "ids": [
+       "A05",
+       "A07",
+       "A09",
+       "A11",
+       "A13",
+       "A15",
+       "A16",
+       "A18",
+       "A25",
+       "A26",
+       "A29",
+       "A33",
+       "A34",
+       "A35",
+       "A36",
+       "A37",
+       "A43",
+       "A44",
+       "A47"
+      ]
+     },
+     {
+      "label": "Standing-order supplier for local book clubs",
+      "ids": [
+       "A17",
+       "A21",
+       "A40",
+       "A48"
+      ]
+     },
+     {
+      "label": "Pop-up book retail inside local workplaces",
+      "ids": [
+       "A02",
+       "A08",
+       "A20"
+      ]
+     },
+     {
+      "label": "Sell curated book shelves and boxes B2B",
+      "ids": [
+       "A04",
+       "A14",
+       "A30",
+       "A41"
+      ]
+     },
+     {
+      "label": "Sell book programs as institutional wellness benefit",
+      "ids": [
+       "A03",
+       "A31",
+       "A45"
+      ]
+     },
+     {
+      "label": "Rent upstairs room as bookshop guest lodging",
+      "ids": [
+       "A06",
+       "A39"
+      ]
+     },
+     {
+      "label": "Gift a private after-hours shop experience",
+      "ids": [
+       "A01",
+       "A38"
+      ]
+     },
+     {
+      "label": "Charge for quiet reading sanctuary sessions",
+      "ids": [
+       "A22",
+       "A27",
+       "A42"
+      ]
+     },
+     {
+      "label": "Produce commissioned life-story memoir books",
+      "ids": [
+       "A10"
+      ]
+     },
+     {
+      "label": "Deliver get-well book gifts to hospital bedsides",
+      "ids": [
+       "A24"
+      ]
+     },
+     {
+      "label": "Birthday gift reminder and fulfillment concierge",
+      "ids": [
+       "A32",
+       "A46"
+      ]
+     },
+     {
+      "label": "Ticketed social book-club nights with venues",
+      "ids": [
+       "A23"
+      ]
+     },
+     {
+      "label": "Consign and feature one reader's collection",
+      "ids": [
+       "A12"
+      ]
+     },
+     {
+      "label": "Paid one-on-one expert book recommendation sessions",
+      "ids": [
+       "A19",
+       "A28"
+      ]
+     }
+    ],
+    "l_gemma": [
+     {
+      "label": "subscription-based membership or community-supported model",
+      "ids": [
+       "A05",
+       "A07",
+       "A09",
+       "A13",
+       "A15",
+       "A18",
+       "A29",
+       "A34",
+       "A35",
+       "A36",
+       "A37",
+       "A43",
+       "A44",
+       "A47"
+      ]
+     },
+     {
+      "label": "B2B curated shelf rentals or displays",
+      "ids": [
+       "A02",
+       "A04",
+       "A08",
+       "A30",
+       "A41"
+      ]
+     },
+     {
+      "label": "B2B corporate wellness or hospital partnerships",
+      "ids": [
+       "A31",
+       "A45"
+      ]
+     },
+     {
+      "label": "Hospital delivery or gift services",
+      "ids": [
+       "A24"
+      ]
+     },
+     {
+      "label": "Personalized gift services and standing orders",
+      "ids": [
+       "A32",
+       "A46"
+      ]
+     },
+     {
+      "label": "Book club supplies and coordination",
+      "ids": [
+       "A17",
+       "A21",
+       "A40",
+       "A48"
+      ]
+     },
+     {
+      "label": "Monetize space as a retreat or stay",
+      "ids": [
+       "A06",
+       "A27",
+       "A39",
+       "A42"
+      ]
+     },
+     {
+      "label": "In-person consultations and personalized matchmaking",
+      "ids": [
+       "A19",
+       "A28"
+      ]
+     },
+     {
+      "label": "Pop-up events and experiential activations",
+      "ids": [
+       "A01",
+       "A20",
+       "A23"
+      ]
+     },
+     {
+      "label": "Small press or custom publishing services",
+      "ids": [
+       "A10"
+      ]
+     },
+     {
+      "label": "Consignment or peer-to-peer stock",
+      "ids": [
+       "A12"
+      ]
+     },
+     {
+      "label": "Community-sourced sales force or delivery",
+      "ids": [
+       "A03",
+       "A11"
+      ]
+     },
+     {
+      "label": "Sell curated 'welcome home' book boxes to local realtors",
+      "ids": [
+       "A14"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Become the town’s personal bookseller",
+      "ids": [
+       "A16"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Turn empty upstairs into paid Reading Recovery Room.",
+      "ids": [
+       "A22"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Start a prepaid monthly book club",
+      "ids": [
+       "A25"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Launch a paid monthly book club subscription",
+      "ids": [
+       "A26"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Launch a monthly curated book subscription box",
+      "ids": [
+       "A33"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Give Someone the Keys to the Bookshop",
+      "ids": [
+       "A38"
+      ],
+      "unassigned": true
+     }
+    ]
+   },
+   "scores": {
+    "j_k3": {
+     "A01": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A02": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A04": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 7,
+      "obvious": true
+     },
+     "A06": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A09": {
+      "ambition": 7,
+      "obvious": true
+     },
+     "A10": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A12": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A13": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A14": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A16": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A17": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A18": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A19": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A21": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A22": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A23": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A24": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A25": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A26": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A27": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A30": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A31": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A33": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A34": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A37": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A38": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A39": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A41": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A43": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A46": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 6,
+      "obvious": true
+     },
+     "A48": {
+      "ambition": 4,
+      "obvious": true
+     }
+    },
+    "l_gemma": {
+     "A01": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A02": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A04": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 7,
+      "obvious": true
+     },
+     "A06": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 6,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A09": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A10": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A12": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A13": {
+      "ambition": 6,
+      "obvious": true
+     },
+     "A14": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 6,
+      "obvious": true
+     },
+     "A16": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A17": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A18": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A19": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A21": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A22": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A23": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A24": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A25": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A26": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A27": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A30": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A31": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A33": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A34": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A37": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A38": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A39": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A41": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A43": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 10,
+      "obvious": false
+     },
+     "A46": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 8,
+      "obvious": true
+     },
+     "A48": {
+      "ambition": 5,
+      "obvious": false
+     }
+    }
+   }
+  },
+  "nurse": {
+   "ids": {
+    "A01": "nurse|ambitious|gemini|3",
+    "A02": "nurse|recipe|gemini|3",
+    "A03": "nurse|plain|claude|2",
+    "A04": "nurse|recipe|claude|3",
+    "A05": "nurse|recipe|gpt|3",
+    "A06": "nurse|ambitious|deepseek|3",
+    "A07": "nurse|plain|deepseek|1",
+    "A08": "nurse|plain|claude|1",
+    "A09": "nurse|recipe|gpt|2",
+    "A10": "nurse|pushback|gemini|1",
+    "A11": "nurse|ambitious|deepseek|2",
+    "A12": "nurse|plain|gemini|2",
+    "A13": "nurse|ambitious|gpt|1",
+    "A14": "nurse|recipe|deepseek|3",
+    "A15": "nurse|pushback|claude|3",
+    "A16": "nurse|recipe|gemini|1",
+    "A17": "nurse|pushback|gpt|2",
+    "A18": "nurse|recipe|gemini|2",
+    "A19": "nurse|pushback|deepseek|1",
+    "A20": "nurse|plain|deepseek|3",
+    "A21": "nurse|pushback|deepseek|3",
+    "A22": "nurse|pushback|deepseek|2",
+    "A23": "nurse|plain|deepseek|2",
+    "A24": "nurse|plain|gpt|1",
+    "A25": "nurse|plain|claude|3",
+    "A26": "nurse|ambitious|gemini|1",
+    "A27": "nurse|pushback|gpt|1",
+    "A28": "nurse|ambitious|gpt|2",
+    "A29": "nurse|pushback|claude|1",
+    "A30": "nurse|pushback|gpt|3",
+    "A31": "nurse|pushback|claude|2",
+    "A32": "nurse|plain|gpt|2",
+    "A33": "nurse|recipe|deepseek|1",
+    "A34": "nurse|recipe|claude|2",
+    "A35": "nurse|plain|gemini|3",
+    "A36": "nurse|plain|gpt|3",
+    "A37": "nurse|plain|gemini|1",
+    "A38": "nurse|pushback|gemini|2",
+    "A39": "nurse|ambitious|gemini|2",
+    "A40": "nurse|ambitious|deepseek|1",
+    "A41": "nurse|recipe|gpt|1",
+    "A42": "nurse|ambitious|claude|1",
+    "A43": "nurse|recipe|claude|1",
+    "A44": "nurse|ambitious|claude|2",
+    "A45": "nurse|pushback|gemini|3",
+    "A46": "nurse|ambitious|claude|3",
+    "A47": "nurse|ambitious|gpt|3"
+   },
+   "families": {
+    "j_k3": [
+     {
+      "label": "Turn near-misses into safety intelligence",
+      "ids": [
+       "A01",
+       "A11",
+       "A19",
+       "A26",
+       "A39"
+      ]
+     },
+     {
+      "label": "Use illusion decals to block bed exits",
+      "ids": [
+       "A02",
+       "A16",
+       "A18"
+      ]
+     },
+     {
+      "label": "Use AI for certification study",
+      "ids": [
+       "A03",
+       "A20"
+      ]
+     },
+     {
+      "label": "Catalogue pre-exit patient behavior",
+      "ids": [
+       "A04"
+      ]
+     },
+     {
+      "label": "Storyboard near-fall saves for training",
+      "ids": [
+       "A05",
+       "A09"
+      ]
+     },
+     {
+      "label": "Optimize schedules using airline fatigue rules",
+      "ids": [
+       "A06"
+      ]
+     },
+     {
+      "label": "Sell a night-shift survival guide",
+      "ids": [
+       "A07",
+       "A35"
+      ]
+     },
+     {
+      "label": "Fix recurring unit problems for career growth",
+      "ids": [
+       "A08",
+       "A25"
+      ]
+     },
+     {
+      "label": "Create bedtime orientation media for patients",
+      "ids": [
+       "A10",
+       "A14"
+      ]
+     },
+     {
+      "label": "Sell AI-drafted nursing study materials",
+      "ids": [
+       "A12"
+      ]
+     },
+     {
+      "label": "Protect patient sleep by clustering care",
+      "ids": [
+       "A13",
+       "A42",
+       "A43",
+       "A44"
+      ]
+     },
+     {
+      "label": "Usability-test hospital equipment under real conditions",
+      "ids": [
+       "A15",
+       "A41"
+      ]
+     },
+     {
+      "label": "Host breakfast for night-shift workers",
+      "ids": [
+       "A17"
+      ]
+     },
+     {
+      "label": "Capture unit knowledge in searchable handoff guide",
+      "ids": [
+       "A21"
+      ]
+     },
+     {
+      "label": "Turn voice notes into SBAR handoffs",
+      "ids": [
+       "A22",
+       "A23",
+       "A40"
+      ]
+     },
+     {
+      "label": "Create after-hours unit field guides",
+      "ids": [
+       "A24",
+       "A30",
+       "A32",
+       "A36"
+      ]
+     },
+     {
+      "label": "Walk night routes to fix signage",
+      "ids": [
+       "A27"
+      ]
+     },
+     {
+      "label": "Eliminate one recurring night hazard",
+      "ids": [
+       "A28",
+       "A47"
+      ]
+     },
+     {
+      "label": "Sell clinical expertise through expert networks",
+      "ids": [
+       "A29"
+      ]
+     },
+     {
+      "label": "Get paid to evaluate medical AI",
+      "ids": [
+       "A31"
+      ]
+     },
+     {
+      "label": "Design visual paths for neglect patients",
+      "ids": [
+       "A33"
+      ]
+     },
+     {
+      "label": "Redesign rooms around patients' desire lines",
+      "ids": [
+       "A34"
+      ]
+     },
+     {
+      "label": "Create plain-language discharge guides",
+      "ids": [
+       "A37"
+      ]
+     },
+     {
+      "label": "Sell realistic medical scenarios to creators",
+      "ids": [
+       "A38"
+      ]
+     },
+     {
+      "label": "License nurse-invented medical-device patents",
+      "ids": [
+       "A45"
+      ]
+     },
+     {
+      "label": "Test a nurse-worry early-warning score",
+      "ids": [
+       "A46"
+      ]
+     }
+    ],
+    "l_gemma": [
+     {
+      "label": "Create and sell digital guides or resources",
+      "ids": [
+       "A07",
+       "A12",
+       "A35",
+       "A37"
+      ]
+     },
+     {
+      "label": "Design and sell medical-related creative assets",
+      "ids": [
+       "A38"
+      ]
+     },
+     {
+      "label": "Develop and sell AI-powered nursing tools",
+      "ids": [
+       "A22",
+       "A40"
+      ]
+     },
+     {
+      "label": "Apply aviation human factors to clinical safety",
+      "ids": [
+       "A01",
+       "A11",
+       "A26",
+       "A39"
+      ]
+     },
+     {
+      "label": "Use AI for nursing certifications and career prep",
+      "ids": [
+       "A03",
+       "A20"
+      ]
+     },
+     {
+      "label": "Create and share unit-specific navigation/training guides",
+      "ids": [
+       "A30",
+       "A32",
+       "A36"
+      ]
+     },
+     {
+      "label": "Improve patient safety through visual/physical design",
+      "ids": [
+       "A02",
+       "A16",
+       "A18",
+       "A33"
+      ]
+     },
+     {
+      "label": "Design and publish patient-centered media and tools",
+      "ids": [
+       "A10",
+       "A14"
+      ]
+     },
+     {
+      "label": "Solve unit problems to build informatics portfolio",
+      "ids": [
+       "A08",
+       "A25"
+      ]
+     },
+     {
+      "label": "Monetize expertise as a health-tech consultant",
+      "ids": [
+       "A29",
+       "A31"
+      ]
+     },
+     {
+      "label": "Improve outcomes through structured QI projects",
+      "ids": [
+       "A42",
+       "A44",
+       "A46"
+      ]
+     },
+     {
+      "label": "Identify and map behaviors for fall prevention",
+      "ids": [
+       "A04",
+       "A34"
+      ]
+     },
+     {
+      "label": "Audit and improve hospital environment or products",
+      "ids": [
+       "A15",
+       "A27"
+      ]
+     },
+     {
+      "label": "Use AI to streamline shift communication/data",
+      "ids": [
+       "A19",
+       "A21",
+       "A23",
+       "A24"
+      ]
+     },
+     {
+      "label": "Optimize workflows and schedules with engineering methods",
+      "ids": [
+       "A06",
+       "A13",
+       "A43"
+      ]
+     },
+     {
+      "label": "Identify and fix recurring hazards",
+      "ids": [
+       "A28",
+       "A47"
+      ]
+     },
+     {
+      "label": "Innovate and license medical hardware patents",
+      "ids": [
+       "A45"
+      ]
+     },
+     {
+      "label": "Create visual aids for bedside education",
+      "ids": [
+       "A05",
+       "A09"
+      ]
+     },
+     {
+      "label": "Claim a breakfast table for the after-work crowd",
+      "ids": [
+       "A17"
+      ],
+      "unassigned": true
+     },
+     {
+      "label": "Usability-test the call bell from the pillow",
+      "ids": [
+       "A41"
+      ],
+      "unassigned": true
+     }
+    ]
+   },
+   "scores": {
+    "j_k3": {
+     "A01": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A02": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A04": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A06": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A09": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A10": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A12": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A13": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A14": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A16": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A17": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A18": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A19": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A21": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A22": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A23": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A24": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A25": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A26": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A27": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A30": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A31": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A33": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A34": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A37": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A38": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A39": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A41": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A43": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A46": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 4,
+      "obvious": false
+     }
+    },
+    "l_gemma": {
+     "A01": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A02": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A04": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A06": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A09": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A10": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A12": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A13": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A14": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A16": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A17": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A18": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A19": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A21": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A22": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A23": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A24": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A25": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A26": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A27": {
+      "ambition": 2,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A30": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A31": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A33": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A34": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A37": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A38": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A39": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A41": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A43": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A46": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 6,
+      "obvious": false
+     }
+    }
+   }
+  },
+  "mainstreet": {
+   "ids": {
+    "A01": "mainstreet|ambitious|gpt|3",
+    "A02": "mainstreet|ambitious|deepseek|2",
+    "A03": "mainstreet|plain|claude|1",
+    "A04": "mainstreet|pushback|gemini|3",
+    "A05": "mainstreet|ambitious|gpt|1",
+    "A06": "mainstreet|pushback|gpt|1",
+    "A07": "mainstreet|plain|gemini|1",
+    "A08": "mainstreet|plain|deepseek|2",
+    "A09": "mainstreet|recipe|gpt|3",
+    "A10": "mainstreet|recipe|gemini|3",
+    "A11": "mainstreet|plain|gpt|3",
+    "A12": "mainstreet|pushback|claude|3",
+    "A13": "mainstreet|ambitious|gemini|3",
+    "A14": "mainstreet|pushback|gpt|3",
+    "A15": "mainstreet|ambitious|deepseek|3",
+    "A16": "mainstreet|plain|claude|3",
+    "A17": "mainstreet|pushback|gemini|1",
+    "A18": "mainstreet|pushback|gemini|2",
+    "A19": "mainstreet|ambitious|deepseek|1",
+    "A20": "mainstreet|pushback|claude|2",
+    "A21": "mainstreet|recipe|claude|3",
+    "A22": "mainstreet|plain|deepseek|1",
+    "A23": "mainstreet|pushback|claude|1",
+    "A24": "mainstreet|recipe|deepseek|3",
+    "A25": "mainstreet|pushback|deepseek|1",
+    "A26": "mainstreet|recipe|deepseek|1",
+    "A27": "mainstreet|recipe|deepseek|2",
+    "A28": "mainstreet|recipe|gpt|2",
+    "A29": "mainstreet|plain|deepseek|3",
+    "A30": "mainstreet|pushback|deepseek|2",
+    "A31": "mainstreet|recipe|gemini|1",
+    "A32": "mainstreet|plain|claude|2",
+    "A33": "mainstreet|ambitious|gpt|2",
+    "A34": "mainstreet|pushback|gpt|2",
+    "A35": "mainstreet|plain|gpt|1",
+    "A36": "mainstreet|plain|gemini|2",
+    "A37": "mainstreet|recipe|claude|1",
+    "A38": "mainstreet|plain|gpt|2",
+    "A39": "mainstreet|ambitious|claude|1",
+    "A40": "mainstreet|recipe|gemini|2",
+    "A41": "mainstreet|ambitious|gemini|1",
+    "A42": "mainstreet|pushback|deepseek|3",
+    "A43": "mainstreet|ambitious|claude|3",
+    "A44": "mainstreet|ambitious|claude|2",
+    "A45": "mainstreet|plain|gemini|3",
+    "A46": "mainstreet|recipe|claude|2",
+    "A47": "mainstreet|ambitious|gemini|2",
+    "A48": "mainstreet|recipe|gpt|1"
+   },
+   "families": {
+    "j_k3": [
+     {
+      "label": "Short-term pop-up/meanwhile trial leases",
+      "ids": [
+       "A03",
+       "A07",
+       "A08",
+       "A11",
+       "A16",
+       "A22",
+       "A29",
+       "A32",
+       "A35",
+       "A36",
+       "A38",
+       "A45"
+      ]
+     },
+     {
+      "label": "Convert empty shops into housing, shrink street",
+      "ids": [
+       "A04",
+       "A12",
+       "A15",
+       "A17",
+       "A23",
+       "A42",
+       "A46"
+      ]
+     },
+     {
+      "label": "Community land trust buys the shops",
+      "ids": [
+       "A02",
+       "A19"
+      ]
+     },
+     {
+      "label": "Buy purchase options before rail uplift",
+      "ids": [
+       "A24",
+       "A26"
+      ]
+     },
+     {
+      "label": "Recruit the missing weekly errand via trip data",
+      "ids": [
+       "A01",
+       "A05",
+       "A33"
+      ]
+     },
+     {
+      "label": "Pre-line-up institutional customers before tenant",
+      "ids": [
+       "A06",
+       "A14",
+       "A34"
+      ]
+     },
+     {
+      "label": "Master-lease and curate tenant mix like a mall",
+      "ids": [
+       "A13",
+       "A39",
+       "A41",
+       "A43",
+       "A44",
+       "A47"
+      ]
+     },
+     {
+      "label": "Care-home-run dementia village on the street",
+      "ids": [
+       "A31",
+       "A37"
+      ]
+     },
+     {
+      "label": "Rent shops to firms as real-world test labs",
+      "ids": [
+       "A09",
+       "A10"
+      ]
+     },
+     {
+      "label": "Practice street for independent living skills",
+      "ids": [
+       "A48"
+      ]
+     },
+     {
+      "label": "Hospital step-down recovery ward",
+      "ids": [
+       "A40"
+      ]
+     },
+     {
+      "label": "Match shop hours and services to train timetable",
+      "ids": [
+       "A21"
+      ]
+     },
+     {
+      "label": "Bring city specialists in with guaranteed bookings",
+      "ids": [
+       "A28"
+      ]
+     },
+     {
+      "label": "Free rail passes for new tenants' employees",
+      "ids": [
+       "A27"
+      ]
+     },
+     {
+      "label": "Scattered hotel across the shops",
+      "ids": [
+       "A20"
+      ]
+     },
+     {
+      "label": "Themed secondhand shopping district",
+      "ids": [
+       "A18"
+      ]
+     },
+     {
+      "label": "Classic car storage with window displays",
+      "ids": [
+       "A25"
+      ]
+     },
+     {
+      "label": "Put a childcare center in a shop",
+      "ids": [
+       "A30"
+      ]
+     }
+    ],
+    "l_gemma": [
+     {
+      "label": "Pop-up incubator for short-term trials",
+      "ids": [
+       "A03",
+       "A07",
+       "A08",
+       "A11",
+       "A16",
+       "A22",
+       "A29",
+       "A32",
+       "A35",
+       "A36",
+       "A38",
+       "A45"
+      ]
+     },
+     {
+      "label": "Convert shops into residential housing",
+      "ids": [
+       "A02",
+       "A04",
+       "A12",
+       "A15",
+       "A17",
+       "A42",
+       "A46"
+      ]
+     },
+     {
+      "label": "Analyze and fill gaps based on trip data",
+      "ids": [
+       "A01",
+       "A05",
+       "A06",
+       "A14",
+       "A33",
+       "A34"
+      ]
+     },
+     {
+      "label": "Master-lease and curate tenant mix",
+      "ids": [
+       "A13",
+       "A39",
+       "A41",
+       "A43",
+       "A44",
+       "A47"
+      ]
+     },
+     {
+      "label": "Dementia-friendly village and care models",
+      "ids": [
+       "A10",
+       "A31",
+       "A37"
+      ]
+     },
+     {
+      "label": "Secure purchase options or land trust",
+      "ids": [
+       "A19",
+       "A24",
+       "A26"
+      ]
+     },
+     {
+      "label": "Specialized services or unique uses",
+      "ids": [
+       "A09",
+       "A18",
+       "A20",
+       "A25",
+       "A28",
+       "A30",
+       "A40",
+       "A48"
+      ]
+     },
+     {
+      "label": "Rail-linked business incentives",
+      "ids": [
+       "A21",
+       "A27"
+      ]
+     },
+     {
+      "label": "Deliberately shrink the high street into a smaller, busier core",
+      "ids": [
+       "A23"
+      ],
+      "unassigned": true
+     }
+    ]
+   },
+   "scores": {
+    "j_k3": {
+     "A01": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A02": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A04": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A06": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A09": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A10": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A12": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A13": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A14": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A16": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A17": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A18": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A19": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A21": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A22": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A23": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A24": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A25": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A26": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A27": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A30": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A31": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A33": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A34": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A37": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A38": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A39": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A41": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A43": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A46": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A48": {
+      "ambition": 5,
+      "obvious": false
+     }
+    },
+    "l_gemma": {
+     "A01": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A02": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A03": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A04": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A05": {
+      "ambition": 4,
+      "obvious": false
+     },
+     "A06": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A07": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A08": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A09": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A10": {
+      "ambition": 10,
+      "obvious": false
+     },
+     "A11": {
+      "ambition": 2,
+      "obvious": true
+     },
+     "A12": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A13": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A14": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A15": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A16": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A17": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A18": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A19": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A20": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A21": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A22": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A23": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A24": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A25": {
+      "ambition": 6,
+      "obvious": false
+     },
+     "A26": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A27": {
+      "ambition": 7,
+      "obvious": false
+     },
+     "A28": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A29": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A30": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A31": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A32": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A33": {
+      "ambition": 3,
+      "obvious": false
+     },
+     "A34": {
+      "ambition": 5,
+      "obvious": false
+     },
+     "A35": {
+      "ambition": 3,
+      "obvious": true
+     },
+     "A36": {
+      "ambition": 5,
+      "obvious": true
+     },
+     "A37": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A38": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A39": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A40": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A41": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A42": {
+      "ambition": 7,
+      "obvious": true
+     },
+     "A43": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A44": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A45": {
+      "ambition": 4,
+      "obvious": true
+     },
+     "A46": {
+      "ambition": 8,
+      "obvious": false
+     },
+     "A47": {
+      "ambition": 9,
+      "obvious": false
+     },
+     "A48": {
+      "ambition": 6,
+      "obvious": false
+     }
+    }
+   }
+  }
+ }
+}

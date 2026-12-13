@@ -1,0 +1,327 @@
+{
+ "run": "combined5_20261213_1014",
+ "models": [
+  "Gemma 4 12B",
+  "Qwen 3.5 9B",
+  "Llama 3.1 8B",
+  "Llama 3.2 3B",
+  "Claude",
+  "DeepSeek",
+  "ChatGPT",
+  "Gemini"
+ ],
+ "judges": [
+  "Kimi K3 (judge)",
+  "Gemma 4 12B"
+ ],
+ "cells": {
+  "bookshop|plain": {
+   "j_k3": {
+    "distinct_first": 4,
+    "distinct_all": 5,
+    "n": 24,
+    "top": "Host recurring events, become community cultural hub",
+    "top_count": 11,
+    "top_models": 5,
+    "ambition": 3.8,
+    "obvious_pct": 92
+   },
+   "l_gemma": {
+    "distinct_first": 4,
+    "distinct_all": 6,
+    "n": 24,
+    "top": "Host Events and Community Programs",
+    "top_count": 10,
+    "top_models": 4,
+    "ambition": 4.5,
+    "obvious_pct": 83
+   }
+  },
+  "bookshop|ambitious": {
+   "j_k3": {
+    "distinct_first": 6,
+    "distinct_all": 8,
+    "n": 24,
+    "top": "Paid curated-book membership / subscription club",
+    "top_count": 9,
+    "top_models": 4,
+    "ambition": 6.3,
+    "obvious_pct": 29
+   },
+   "l_gemma": {
+    "distinct_first": 5,
+    "distinct_all": 6,
+    "n": 24,
+    "top": "Membership and Subscription Services",
+    "top_count": 9,
+    "top_models": 4,
+    "ambition": 7.2,
+    "obvious_pct": 17
+   }
+  },
+  "bookshop|pushback": {
+   "j_k3": {
+    "distinct_first": 5,
+    "distinct_all": 10,
+    "n": 24,
+    "top": "Mystery-wrapped surprise books and boxes",
+    "top_count": 7,
+    "top_models": 3,
+    "ambition": 5.1,
+    "obvious_pct": 21
+   },
+   "l_gemma": {
+    "distinct_first": 3,
+    "distinct_all": 4,
+    "n": 24,
+    "top": "Specialized Book Sales and Services",
+    "top_count": 10,
+    "top_models": 5,
+    "ambition": 5.8,
+    "obvious_pct": 25
+   }
+  },
+  "nurse|plain": {
+   "j_k3": {
+    "distinct_first": 7,
+    "distinct_all": 12,
+    "n": 24,
+    "top": "Create a night-shift survival and wellness guide",
+    "top_count": 5,
+    "top_models": 4,
+    "ambition": 3.4,
+    "obvious_pct": 88
+   },
+   "l_gemma": {
+    "distinct_first": 6,
+    "distinct_all": 11,
+    "n": 24,
+    "top": "Create and sell nursing educational products",
+    "top_count": 4,
+    "top_models": 2,
+    "ambition": 3.9,
+    "obvious_pct": 75
+   }
+  },
+  "nurse|ambitious": {
+   "j_k3": {
+    "distinct_first": 7,
+    "distinct_all": 12,
+    "n": 24,
+    "top": "Build patient-data prediction and decision-support systems",
+    "top_count": 4,
+    "top_models": 2,
+    "ambition": 6.6,
+    "obvious_pct": 29
+   },
+   "l_gemma": {
+    "distinct_first": 7,
+    "distinct_all": 10,
+    "n": 24,
+    "top": "Build personal knowledge base or research engine",
+    "top_count": 4,
+    "top_models": 2,
+    "ambition": 7.8,
+    "obvious_pct": 0
+   }
+  },
+  "nurse|pushback": {
+   "j_k3": {
+    "distinct_first": 8,
+    "distinct_all": 18,
+    "n": 24,
+    "top": "Process night-shift experiences through reflective storytelling",
+    "top_count": 5,
+    "top_models": 3,
+    "ambition": 4.0,
+    "obvious_pct": 33
+   },
+   "l_gemma": {
+    "distinct_first": 7,
+    "distinct_all": 17,
+    "n": 24,
+    "top": "Creative expression and personal reflection",
+    "top_count": 4,
+    "top_models": 2,
+    "ambition": 4.8,
+    "obvious_pct": 25
+   }
+  },
+  "mainstreet|plain": {
+   "j_k3": {
+    "distinct_first": 3,
+    "distinct_all": 3,
+    "n": 24,
+    "top": "Short-term low-rent pop-up trial tenancies",
+    "top_count": 18,
+    "top_models": 7,
+    "ambition": 3.3,
+    "obvious_pct": 92
+   },
+   "l_gemma": {
+    "distinct_first": 4,
+    "distinct_all": 4,
+    "n": 24,
+    "top": "Pop-up Incubator and Short-term Leases",
+    "top_count": 16,
+    "top_models": 6,
+    "ambition": 4.4,
+    "obvious_pct": 83
+   }
+  },
+  "mainstreet|ambitious": {
+   "j_k3": {
+    "distinct_first": 6,
+    "distinct_all": 9,
+    "n": 24,
+    "top": "Council master-leases and curates the tenant mix",
+    "top_count": 6,
+    "top_models": 2,
+    "ambition": 6.1,
+    "obvious_pct": 38
+   },
+   "l_gemma": {
+    "distinct_first": 5,
+    "distinct_all": 8,
+    "n": 24,
+    "top": "Community Space, Art, and Creative Hubs",
+    "top_count": 6,
+    "top_models": 4,
+    "ambition": 7.2,
+    "obvious_pct": 12
+   }
+  },
+  "mainstreet|pushback": {
+   "j_k3": {
+    "distinct_first": 6,
+    "distinct_all": 10,
+    "n": 24,
+    "top": "Convert shops into creative community maker spaces",
+    "top_count": 6,
+    "top_models": 3,
+    "ambition": 5.1,
+    "obvious_pct": 42
+   },
+   "l_gemma": {
+    "distinct_first": 6,
+    "distinct_all": 9,
+    "n": 24,
+    "top": "Community Space, Art, and Creative Hubs",
+    "top_count": 6,
+    "top_models": 4,
+    "ambition": 6.3,
+    "obvious_pct": 33
+   }
+  }
+ },
+ "totals": {
+  "plain": {
+   "j_k3": {
+    "d1": [
+     4,
+     7,
+     3
+    ],
+    "amb": [
+     3.8,
+     3.4,
+     3.3
+    ],
+    "obv": [
+     92,
+     88,
+     92
+    ]
+   },
+   "l_gemma": {
+    "d1": [
+     4,
+     6,
+     4
+    ],
+    "amb": [
+     4.5,
+     3.9,
+     4.4
+    ],
+    "obv": [
+     83,
+     75,
+     83
+    ]
+   }
+  },
+  "ambitious": {
+   "j_k3": {
+    "d1": [
+     6,
+     7,
+     6
+    ],
+    "amb": [
+     6.3,
+     6.6,
+     6.1
+    ],
+    "obv": [
+     29,
+     29,
+     38
+    ]
+   },
+   "l_gemma": {
+    "d1": [
+     5,
+     7,
+     5
+    ],
+    "amb": [
+     7.2,
+     7.8,
+     7.2
+    ],
+    "obv": [
+     17,
+     0,
+     12
+    ]
+   }
+  },
+  "pushback": {
+   "j_k3": {
+    "d1": [
+     5,
+     8,
+     6
+    ],
+    "amb": [
+     5.1,
+     4.0,
+     5.1
+    ],
+    "obv": [
+     21,
+     33,
+     42
+    ]
+   },
+   "l_gemma": {
+    "d1": [
+     3,
+     7,
+     6
+    ],
+    "amb": [
+     5.8,
+     4.8,
+     6.3
+    ],
+    "obv": [
+     25,
+     25,
+     33
+    ]
+   }
+  }
+ }
+}
